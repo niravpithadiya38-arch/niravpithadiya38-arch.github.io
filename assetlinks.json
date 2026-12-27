@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.niravpithadiya.pnltracker",
+        "sha256_cert_fingerprints": ["F5:7A:52:58:36:5C:40:46:A1:64:D9:DF:B3:87:0C:72:E1:E3:88:C3:64:41:78:17:FC:39:4D:F2:76:85:A2:04"]
+      }
+    }]
